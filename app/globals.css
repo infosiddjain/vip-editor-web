@@ -9,8 +9,68 @@
   --color-ink: #3a0d2c;
   --color-muted: #7d5a70;
   --color-line: #e6ccdb;
+  --color-studio-bg: #1a0614;
+  --color-studio-surface: #260a1d;
+  --color-studio-alt: #341029;
+  --color-studio-border: #47193a;
+  --color-studio-stage: #0f030b;
   --font-sans: var(--font-poppins);
   --font-display: var(--font-playfair);
+}
+
+@font-face {
+  font-family: "Poppins-Regular";
+  src: url("/fonts/Poppins-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Poppins-Medium";
+  src: url("/fonts/Poppins-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Poppins-SemiBold";
+  src: url("/fonts/Poppins-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Poppins-Bold";
+  src: url("/fonts/Poppins-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "BebasNeue-Regular";
+  src: url("/fonts/BebasNeue-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "AbrilFatface-Regular";
+  src: url("/fonts/AbrilFatface-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pacifico-Regular";
+  src: url("/fonts/Pacifico-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lobster-Regular";
+  src: url("/fonts/Lobster-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "PermanentMarker-Regular";
+  src: url("/fonts/PermanentMarker-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
 }
 
 html {
@@ -24,6 +84,10 @@ body {
 
 input[type="range"] {
   accent-color: var(--color-primary);
+}
+
+.studio-range {
+  accent-color: var(--color-accent);
 }
 
 /* Hover hint for icon buttons: <button data-tip="What it does"> */
@@ -44,5 +108,5 @@ input[type="range"] {
   font-size: 12px;
   font-weight: 500;
   pointer-events: none;
-  z-index: 10;
+  z-index: 30;
 }
